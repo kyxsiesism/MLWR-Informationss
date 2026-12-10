@@ -1,0 +1,46 @@
+body {
+    background-color: antiquewhite;
+}
+
+@font-face {
+    src: url(fonts/Anton-Regular.ttf);
+    font-family: 'Playwright Regular';
+}
+
+#Abt {
+    text-align: center;
+    color: black;
+    font-style: italic;
+    font-family: "Playwright Regular";
+
+}
+
+header {
+    text-align-last: center;
+    color: black;
+    font-family: "Playwright Regular";
+}
+
+#abtsect {
+    text-align: center;
+    color: black;
+    border-color: black;
+    border-radius: 25%;
+    font-family: "Playwright Regular";
+    height: auto;
+}
+
+#welcome2 {
+    font-style: italic;
+}
+
+#MLWRTYPES{
+    font-family: "Playwright Regular";
+    text-align: center;
+    border-top: 30px black;
+}
+
+
+.pagination{
+    text-align-last: center;
+}
